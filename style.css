@@ -1,15 +1,525 @@
-body {
+
+/* BASIC SETTINGS */
+* {
     margin: 0;
-    font-family: Arial, sans-serif;
-    background-color: #fff8f0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #fffdf9;
+    color: #352b24;
+    line-height: 1.7;
+}
+
+:root {
+    --orange: #e58a45;
+    --dark: #352b24;
+    --cream: #fff4e8;
+    --light: #fffdf9;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.05);
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: 800;
+    color: var(--dark);
+}
+
+.logo span {
+    color: var(--orange);
+}
+
+.navbar nav {
+    display: flex;
+    gap: 28px;
+}
+
+.navbar nav a {
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.navbar nav a:hover {
+    color: var(--orange);
+}
+
+.nav-button {
+    background: var(--orange);
+    color: white;
+    padding: 11px 22px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+
+/* HERO SECTION */
+.hero {
+    min-height: 590px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    padding: 70px 8%;
+    background: linear-gradient(120deg, #fff4e8, #fffaf5);
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.small-heading {
+    display: inline-block;
+    color: #cf7936;
+    background: #ffead6;
+    padding: 8px 16px;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 5vw, 65px);
+    line-height: 1.2;
+    margin: 25px 0;
+    font-weight: 800;
+}
+
+.hero h1 span {
+    color: var(--orange);
+    display: block;
+}
+
+.hero-text > p {
+    color: #766c63;
+    font-size: 15px;
+    max-width: 500px;
+    margin-bottom: 28px;
+}
+
+.main-button {
+    display: inline-block;
+    background: var(--orange);
+    color: white;
+    padding: 14px 25px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.main-button:hover {
+    background: #c66e2f;
+    transform: translateY(-3px);
+}
+
+.hero-message {
+    margin-top: 30px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.hero-picture {
+    flex: 1;
+    max-width: 480px;
+}
+
+.hero-picture img {
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+    border-radius: 180px 180px 30px 30px;
+    box-shadow: 0 20px 45px rgba(0,0,0,0.12);
+}
+
+
+/* COMMON SECTIONS */
+.section {
+    padding: 85px 8%;
+}
+
+.section-title {
     text-align: center;
+    margin-bottom: 45px;
 }
 
-h1 {
-    color: #8b4513;
+.section-title h2 {
+    font-size: clamp(28px, 4vw, 40px);
+    margin: 15px 0 8px;
 }
 
-p {
-    color: #555;
+.section-title h2 span {
+    color: var(--orange);
+}
+
+.section-title > p {
+    color: #80766d;
+    font-size: 14px;
+}
+
+
+/* ABOUT SECTION */
+.about {
+    display: flex;
+    align-items: center;
+    gap: 65px;
+}
+
+.about-picture,
+.about-text {
+    flex: 1;
+}
+
+.about-picture img {
+    height: 390px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 25px;
+}
+
+.about-text h2 {
+    font-size: 37px;
+    line-height: 1.3;
+    margin: 20px 0;
+}
+
+.about-text h2 span {
+    color: var(--orange);
+}
+
+.about-text p {
+    color: #766c63;
+    font-size: 14px;
+    margin-bottom: 17px;
+}
+
+
+/* MISSION SECTION */
+.mission {
+    background: var(--cream);
+}
+
+.mission-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.mission-card {
+    background: white;
+    text-align: center;
+    padding: 35px 25px;
+    border-radius: 20px;
+    transition: 0.3s;
+    border: 1px solid #f2e6d8;
+}
+
+.mission-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+}
+
+.emoji {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.mission-card h3 {
     font-size: 18px;
+    margin-bottom: 10px;
 }
+
+.mission-card p {
+    font-size: 13px;
+    color: #80766d;
+}
+
+
+/* FOUNDING TEAM */
+.team-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.team-card {
+    text-align: center;
+    background: #fff7ee;
+    padding: 30px 12px;
+    border-radius: 20px;
+    border: 1px solid #f2e6d8;
+    transition: 0.3s;
+}
+
+.team-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.08);
+}
+
+.member-avatar {
+    height: 85px;
+    width: 85px;
+    margin: 0 auto 18px;
+    background: #ffe8d1;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px;
+}
+
+.team-card h3 {
+    font-size: 15px;
+}
+
+.team-card p {
+    font-size: 12px;
+    color: var(--orange);
+    font-weight: 600;
+}
+
+
+/* ADOPTION STORIES */
+.stories {
+    background: #fff7ee;
+}
+
+.story-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.story-card {
+    background: white;
+    overflow: hidden;
+    border-radius: 20px;
+    transition: 0.3s;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.04);
+}
+
+.story-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.09);
+}
+
+.story-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.story-content {
+    padding: 23px;
+}
+
+.story-content h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.story-content p {
+    color: #80766d;
+    font-size: 13px;
+}
+
+
+/* CLOSING SECTION */
+.closing {
+    text-align: center;
+    padding: 65px 20px;
+    background: var(--orange);
+    color: white;
+}
+
+.closing h2 {
+    font-size: clamp(25px, 4vw, 38px);
+    margin-bottom: 12px;
+}
+
+.closing p {
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.closing-button {
+    display: inline-block;
+    background: white;
+    color: #c66e2f;
+    padding: 12px 25px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+
+/* FOOTER */
+.footer {
+    background: #302b25;
+    color: white;
+    text-align: center;
+    padding: 45px 20px 20px;
+}
+
+.footer .logo {
+    color: white;
+}
+
+.footer > p {
+    color: #d0c3b6;
+    font-size: 13px;
+    margin: 12px 0;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin: 25px 0;
+}
+
+.footer-links a {
+    font-size: 13px;
+    color: #eee0d5;
+}
+
+.footer-links a:hover {
+    color: var(--orange);
+}
+
+.footer .copyright {
+    border-top: 1px solid #51483f;
+    padding-top: 18px;
+    font-size: 11px;
+}
+
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 900px) {
+
+    .navbar {
+        padding: 18px 5%;
+    }
+
+    .navbar nav {
+        gap: 13px;
+    }
+
+    .nav-button {
+        display: none;
+    }
+
+    .hero {
+        padding: 60px 5%;
+        gap: 25px;
+    }
+
+    .section {
+        padding: 65px 5%;
+    }
+
+    .team-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 650px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .navbar nav {
+        width: 100%;
+        justify-content: space-between;
+        gap: 5px;
+    }
+
+    .navbar nav a {
+        font-size: 10px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 50px 6%;
+    }
+
+    .hero-text > p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-picture {
+        width: 100%;
+    }
+
+    .hero-picture img {
+        height: 320px;
+    }
+
+    .about {
+        flex-direction: column;
+    }
+
+    .about-text h2 {
+        font-size: 30px;
+    }
+
+    .about-picture img {
+        height: 280px;
+    }
+
+    .mission-container,
+    .story-container {
+        grid-template-columns: 1fr;
+    }
+
+    .team-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .team-card {
+        padding: 25px 8px;
+    }
+
+    .team-card h3 {
+        font-size: 12px;
+    }
+
+    .story-card img {
+        height: 230px;
+    }
+    }
+        
