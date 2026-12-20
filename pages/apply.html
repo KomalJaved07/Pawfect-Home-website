@@ -39,30 +39,23 @@
       <option>Apartment</option>
       <option>Shared Accommodation</option>
     </select><br><br>
-    <label>Is your housing pet-friendly?
-      <select id="petFriendly" required>
-        <option value="">Select</option>
-        <option>Yes</option>
-        <option>No</option>
-      </select>
-    </label><br><br>
+    <p>Is your housing pet-friendly?</p>
+<label class="choice"><input type="radio" name="petFriendly" value="Yes"> Yes</label>
+<label class="choice"><input type="radio" name="petFriendly" value="No"> No</label>
+<br><br>
 
     <h3>3. Household</h3>
     <label>Number of people in household: <input type="number" id="household" min="1" required></label><br><br>
-    <label>Are there children under 10?
-      <select id="children" required>
-        <option value="">Select</option>
-        <option>Yes</option>
-        <option>No</option>
-      </select>
-    </label><br><br>
-    <label>Does anyone in household have pet allergies?
-      <select id="allergies" required>
-        <option value="">Select</option>
-        <option>Yes</option>
-        <option>No</option>
-      </select>
-    </label><br><br>
+   
+      <p>Are there children under 10?</p>
+<label class="choice"><input type="radio" name="children" value="Yes"> Yes</label>
+<label class="choice"><input type="radio" name="children" value="No"> No</label>
+<br><br>
+    <br><br>
+    <p>Does anyone in household have pet allergies?</p>
+<label class="choice"><input type="radio" name="allergies" value="Yes"> Yes</label>
+<label class="choice"><input type="radio" name="allergies" value="No"> No</label>
+<br><br>
 
     <h3>4. Existing Pets</h3>
     <label>Do you currently have pets?
@@ -115,5 +108,21 @@
 </footer>
 
 <script src="../js/form.js"></script>
+<script>
+const existingPets = document.getElementById('existingPets');
+const detailBox = document.getElementById('existingPetsDetail');
+
+function toggleDetail() {
+    if (existingPets.value === 'Yes') {
+        detailBox.disabled = false;
+    } else {
+        detailBox.disabled = true;
+        detailBox.value = '';
+    }
+}
+
+existingPets.addEventListener('change', toggleDetail);
+toggleDetail();
+</script>
 </body>
 </html>
