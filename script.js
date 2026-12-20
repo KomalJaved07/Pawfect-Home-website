@@ -6,7 +6,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
   function openLightbox(src, alt) {
     if (!lightbox || !lightboxImg) return;
-    lightboxImg.src = src;
+    lightboxImg.src='Images/'+src;
     lightboxImg.alt = alt || "";
     lightbox.classList.add("is-open");
   }

@@ -523,3 +523,138 @@ img {
     }
     }
         
+/* ===== ASAD PETS PAGE - CORRECT FIX ===== */
+.roster-wrap {
+  width: 92%;
+  max-width: 1000px;
+  margin: 20px auto;
+  overflow-x: auto;
+}
+
+table.roster {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+table.roster th, table.roster td {
+  border: 1px solid #e5d5c5;
+  padding: 10px 14px;
+  text-align: left;
+}
+
+table.roster th {
+  background: #fff0dd;
+}
+
+.pet-name {
+  font-weight: 700;
+  color: #b45309;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.species-pill {
+  background: #eef2ff;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 13px;
+}
+
+.status {
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 13px;
+  background: #dcfce7;
+}
+
+.adopt-info {
+  width: 92%;
+  max-width: 1000px;
+  margin: 30px auto;
+}
+
+.site-footer {
+  text-align: center;
+  padding: 20px;
+  background: #fff7ee;
+  margin-top: 30px;
+}
+
+/* Lightbox - pic chhoti khulegi, poori screen par nahi */
+.lightbox {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.75);
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.lightbox.is-open, .lightbox.open, .lightbox.show {
+  display: flex;
+}
+
+.lightbox img {
+  max-width: 80% !important;
+  max-height: 80% !important;
+  width: auto !important;
+  height: auto !important;
+  border-radius: 12px;
+  background: white;
+  padding: 10px;
+}
+/* ===== HEADER + SVG FIX - FINAL ===== */
+.site-header {
+  background: #fff7ee;
+  padding: 12px 20px;
+}
+
+.site-header-inner {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.site-header svg {
+  width: 44px !important;
+  height: 44px !important;
+  flex-shrink: 0;
+}
+
+.brand-text {
+  font-weight: 800;
+  font-size: 20px;
+}
+
+.brand-tag {
+  display: block;
+  font-size: 12px;
+  font-weight: 400;
+  color: #666;
+}
+
+.site-nav {
+  margin-left: auto;
+  display: flex;
+  gap: 18px;
+}
+
+.site-nav a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 600;
+}
+
+.page-heading {
+  width: 92%;
+  max-width: 1000px;
+  margin: 20px auto 0;
+}
+
+.page-heading h1 {
+  margin: 0;
+}
