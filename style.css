@@ -939,7 +939,6 @@ img {
   --line: #DED3BE;
   color-scheme: light;
 }
-}
 
 * { box-sizing: border-box; }
 
@@ -1165,7 +1164,7 @@ table.roster tbody tr:nth-child(even) {
 }
 
 .species-cat {
-  background: #DCE3D6;
+  background: #F3E4D0;
   color: var(--pine-deep);
 }
 
