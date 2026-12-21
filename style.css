@@ -983,7 +983,7 @@ table.roster th {
 }
 
 /* Lightbox - pic chhoti khulegi, poori screen par nahi */
-.lightbox {
+.lightbox-overlay {
   display: none;
   position: fixed;
   inset: 0;
@@ -993,11 +993,11 @@ table.roster th {
   z-index: 999;
 }
 
-.lightbox.is-open, .lightbox.open, .lightbox.show {
+.lightbox-overlay.is-open {
   display: flex;
 }
 
-.lightbox img {
+.lightbox-overlay img {
   max-width: 80% !important;
   max-height: 80% !important;
   width: auto !important;
@@ -1005,6 +1005,19 @@ table.roster th {
   border-radius: 12px;
   background: white;
   padding: 10px;
+}
+
+.lightbox-close {
+  position: absolute;
+  top: 20px;
+  right: 28px;
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 2.2rem;
+  line-height: 1;
+  cursor: pointer;
+  padding: 4px 10px;
 }
 /* ===== HEADER + SVG FIX - FINAL ===== */
 .site-header {
