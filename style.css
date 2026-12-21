@@ -1033,12 +1033,6 @@ nav.site-nav a[aria-current="page"] {
   color: var(--pine-deep);
 }
 
-nav.site-nav a:hover,
-nav.site-nav a[aria-current="page"] {
-  border-bottom-color: var(--brass);
-  color: #FFFFFF;
-}
-
 main {
   max-width: 1080px;
   margin: 0 auto;
