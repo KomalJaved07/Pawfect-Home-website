@@ -923,7 +923,7 @@ img {
         height: 230px;
     }
     }
-
+/* Asad Branch */
 :root {
   --bg: #F6F1E7;
   --surface: #FFFDF8;
@@ -1085,8 +1085,8 @@ table.roster caption {
 table.roster thead th {
   text-align: left;
   padding: 14px 18px;
-  background: var(--pine);
-  color: #F2EEE3;
+  background: #FDEEDD;
+  color: var(--pine-deep);
   font-weight: 600;
   font-size: 0.82rem;
   letter-spacing: 0.02em;
@@ -1483,6 +1483,7 @@ table.roster tbody tr:nth-child(even) {
 }
 
 footer.site-footer {
+  background: var(--bg);
   border-top: 1px solid var(--line);
   padding: 28px 32px 40px;
   color: var(--ink-soft);
