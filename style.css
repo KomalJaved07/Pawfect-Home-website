@@ -929,15 +929,16 @@ img {
   --surface: #FFFDF8;
   --ink: #2A2420;
   --ink-soft: #5A5248;
-  --pine: #1F3A2E;
-  --pine-deep: #16291F;
+  --pine: #E67E22;
+  --pine-deep: #3B2A1E;
   --brass: #B8863D;
   --brass-soft: #E7D3AD;
   --clay: #A65D4E;
   --clay-soft: #F0DAD5;
-  --sage: #7C8B7F;
+  --sage: #A98A63;
   --line: #DED3BE;
   color-scheme: light;
+}
 }
 
 * { box-sizing: border-box; }
