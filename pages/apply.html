@@ -27,7 +27,7 @@
     <h3>1. Basic Info</h3>
     <label>Full Name: <input type="text" id="name" required></label><br><br>
     <label>Email: <input type="email" id="email" required></label><br><br>
-    <label>Phone: <input type="tel" id="phone" required></label><br><br>
+   <label>Phone: <input type="tel" id="phone" required pattern="[0-9]{11}" minlength="11" maxlength="11" inputmode="numeric" placeholder="03XXXXXXXXX" title="Please enter exactly 11 digits" oninput="this.value=this.value.replace(/[^0-9]/g,'').slice(0,11)"></label><br>
     <label>Address: <textarea id="address" required></textarea></label><br><br>
     <label>Age: <input type="number" id="age" min="18" required></label><br><br>
 
@@ -107,7 +107,7 @@
 
     <h3>8. References</h3>
     <label>Reference Name: <input type="text" id="refName" required></label><br><br>
-    <label>Reference Phone: <input type="tel" id="refPhone" required></label><br><br>
+   <label>Reference Phone: <input type="tel" id="refPhone" required pattern="[0-9]{11}" minlength="11" maxlength="11" inputmode="numeric" placeholder="03XXXXXXXXX" title="Please enter exactly 11 digits" oninput="this.value=this.value.replace(/[^0-9]/g,'').slice(0,11)"></label><br>
     <label>Reference Relationship: <input type="text" id="refRelation" required></label><br><br>
 
     <label><input type="checkbox" id="agree" required> I agree to a home visit and follow-up checks.</label><br><br>
