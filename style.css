@@ -966,9 +966,10 @@ a {
 }
 
 .site-header {
-  background: var(--pine-deep);
-  color: #F2EEE3;
+  background: #FFFFFF;
+  color: var(--ink);
   padding: 18px 32px;
+  border-bottom: 1px solid var(--line);
 }
 
 .site-header-inner {
@@ -991,6 +992,7 @@ a {
   width: 30px;
   height: 30px;
   flex-shrink: 0;
+  fill: var(--pine);
 }
 
 .brand-text {
@@ -1003,13 +1005,13 @@ a {
   font-family: "Fraunces", Georgia, serif;
   font-size: 1.25rem;
   font-weight: 600;
-  color: #FBF8F1;
+  color: var(--ink);
 }
 
 .brand-tag {
   font-size: 0.72rem;
   letter-spacing: 0.03em;
-  color: var(--brass-soft);
+  color: var(--pine);
 }
 
 nav.site-nav {
@@ -1018,11 +1020,17 @@ nav.site-nav {
 }
 
 nav.site-nav a {
-  color: #E9E4D6;
+  color: var(--pine);
   text-decoration: none;
   font-size: 0.95rem;
   padding-bottom: 3px;
   border-bottom: 2px solid transparent;
+}
+
+nav.site-nav a:hover,
+nav.site-nav a[aria-current="page"] {
+  border-bottom-color: var(--pine);
+  color: var(--pine-deep);
 }
 
 nav.site-nav a:hover,
