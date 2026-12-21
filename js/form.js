@@ -27,4 +27,7 @@ document.getElementById("adoptionForm").addEventListener("submit", function(e) {
   message.style.color = "green";
   message.textContent = "Thank you, " + name + "! Your application has been submitted. We will contact you soon. 🐾";
   this.reset();
+  setTimeout(function() {
+  window.location.href = "../pets.html";
+}, 2000);
 });
