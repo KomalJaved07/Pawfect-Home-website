@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Adoption Application - Pawfect Home</title>
+  <link rel="stylesheet" href="../css/form.css">
+</head>
+<body>
+
+<header>
+  <h1>🐾 Pawfect Home</h1>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="apply.html">Apply to Adopt</a>
+    <a href="pets.html">Our Pets</a>
+    <a href="about.html">About</a>
+  </nav>
+</header>
+
+<main>
+  <h2>Pet Adoption Application Form</h2>
+  <p>Please fill this form carefully. We will contact you after reviewing your application.</p>
+   <p><b>Adopt, don't shop! 🐾 Give a pet a loving home.</b></p>
+  <form id="adoptionForm">
+
+    <h3>1. Basic Info</h3>
+    <label>Full Name: <input type="text" id="name" required></label><br><br>
+    <label>Email: <input type="email" id="email" required></label><br><br>
+   <label>Phone: <input type="tel" id="phone" required pattern="[0-9]{11}" minlength="11" maxlength="11" inputmode="numeric" placeholder="03XXXXXXXXX" title="Please enter exactly 11 digits" oninput="this.value=this.value.replace(/[^0-9]/g,'').slice(0,11)"></label><br>
+    <label>Address: <textarea id="address" required></textarea></label><br><br>
+    <label>Age: <input type="number" id="age" min="18" required></label><br><br>
+
+    <h3>2. Housing Type</h3>
+    <label>What type of housing do you live in?</label><br>
+    <select id="housing" required>
+      <option value="">Select</option>
+      <option>House</option>
+      <option>Apartment</option>
+      <option>Shared Accommodation</option>
+    </select><br><br>
+    <p>Is your housing pet-friendly?</p>
+<label class="choice"><input type="radio" name="petFriendly" value="Yes"> Yes</label>
+<label class="choice"><input type="radio" name="petFriendly" value="No"> No</label>
+<br><br>
+
+    <h3>3. Household</h3>
+    <label>Number of people in household: <input type="number" id="household" min="1" required></label><br><br>
+   
+      <p>Are there children under 10?</p>
+<label class="choice"><input type="radio" name="children" value="Yes"> Yes</label>
+<label class="choice"><input type="radio" name="children" value="No"> No</label>
+<br><br>
+    <br><br>
+    <p>Does anyone in household have pet allergies?</p>
+<label class="choice"><input type="radio" name="allergies" value="Yes"> Yes</label>
+<label class="choice"><input type="radio" name="allergies" value="No"> No</label>
+<br><br>
+
+    <h3>4. Existing Pets</h3>
+    <label>Do you currently have pets?
+      <select id="existingPets" required>
+        <option value="">Select</option>
+        <option>Yes</option>
+        <option>No</option>
+      </select>
+    </label><br><br>
+    <label>If yes, please describe them:<br>
+      <textarea id="existingPetsDetail"></textarea>
+    </label><br><br>
+
+    <h3>5. Motivation</h3>
+<label>Which pet are you interested in?
+  <select id="petName" required>
+    <option value="">Select</option>
+    <option>Jasmine</option>
+    <option>Baxter</option>
+    <option>Moose</option>
+    <option>Daisy</option>
+    <option>Rusty</option>
+    <option>Clementine</option>
+    <option>Oscar</option>
+    <option>Biscuit</option>
+    <option>Pepper</option>
+    <option>Marble</option>
+    <option>Ginger</option>
+  </select>
+</label><br><br>
+    <label>Why do you want to adopt this pet?<br>
+      <textarea id="motivation" required></textarea>
+    </label><br><br>
+
+    <h3>6. Care and Training</h3>
+    <label>How many hours will the pet be alone per day? <input type="number" id="aloneHours" min="0" required></label><br><br>
+    <label>Who will look after the pet when you are away?<br>
+      <textarea id="caretaker" required></textarea>
+    </label><br><br>
+
+    <h3>7. Vet Care</h3>
+    <label>Do you agree to provide regular vet care and vaccinations?
+      <select id="vetCare" required>
+        <option value="">Select</option>
+        <option>Yes</option>
+        <option>No</option>
+      </select>
+    </label><br><br>
+
+    <h3>8. References</h3>
+    <label>Reference Name: <input type="text" id="refName" required></label><br><br>
+   <label>Reference Phone: <input type="tel" id="refPhone" required pattern="[0-9]{11}" minlength="11" maxlength="11" inputmode="numeric" placeholder="03XXXXXXXXX" title="Please enter exactly 11 digits" oninput="this.value=this.value.replace(/[^0-9]/g,'').slice(0,11)"></label><br>
+    <label>Reference Relationship: <input type="text" id="refRelation" required></label><br><br>
+
+    <label><input type="checkbox" id="agree" required> I agree to a home visit and follow-up checks.</label><br><br>
+
+    <button type="submit">Submit Application</button>
+    <p id="message"></p>
+
+  </form>
+</main>
+
+<footer>
+  <p>© 2026 Pawfect Home</p>
+</footer>
+
+<script src="../js/form.js"></script>
+<script>
+const existingPets = document.getElementById('existingPets');
+const detailBox = document.getElementById('existingPetsDetail');
+
+function toggleDetail() {
+    if (existingPets.value === 'Yes') {
+        detailBox.disabled = false;
+    } else {
+        detailBox.disabled = true;
+        detailBox.value = '';
+    }
+}
+
+existingPets.addEventListener('change', toggleDetail);
+toggleDetail();
+</script>
+</body>
+</html>
