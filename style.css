@@ -1523,3 +1523,19 @@ footer.site-footer .footer-inner {
 .page-heading h1 {
   margin: 0;
 }
+
+
+/* About page: Mission & Vision text contrast */
+/* The About mission section is section.mission without .section
+   (the home page mission section also has .section). A later
+   .mission rule changed the background to cream while the text
+   stayed white, so use dark brown text on the light background. */
+section.mission:not(.section) {
+    background: #fff4e8;
+    color: #5b3a29;
+}
+section.mission:not(.section) h2,
+section.mission:not(.section) p,
+section.mission:not(.section) .slogan {
+    color: #5b3a29;
+}
